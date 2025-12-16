@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Мини-игра: Сварка шва</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/welding.css">
+</head>
+<body class="welding-bg">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Сварог <span class="tag">Real Welding</span></div>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="welding_game.html">Мини-игра — сварка</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="accent-text">Мини-игра: варка шва</h1>
+    <p class="hint">Двигайте курсор по шву. Удерживайте кнопку мыши, чтобы варить. Чем ровнее по центру — тем выше качество.</p>
+    <div class="game-controls">
+      <label for="modeSelect">Режим:</label>
+      <select id="modeSelect">
+        <option value="standard">Стандарт</option>
+        <option value="speed">Скорость</option>
+        <option value="precision">Точность</option>
+      </select>
+      <small id="modeHint" class="mode-hint">Стандарт: баланс скорости и качества.</small>
+      <label for="weldType">Шов:</label>
+      <select id="weldType">
+        <option value="butt">Прямой</option>
+        <option value="fillet">Угловой</option>
+        <option value="lap">Нахлесточный</option>
+        <option value="stitch">Точечный</option>
+      </select>
+      <small id="typeHint" class="mode-hint">Выберите тип шва — влияет на кривую и сложность.</small>
+    </div>
+    <div class="game-wrap">
+      <canvas id="weldCanvas" width="900" height="220"></canvas>
+      <div class="hud">
+        <div>Прогресс: <span id="progress">0%</span></div>
+          <div class="bar" aria-hidden="true"><div class="bar-fill" id="progressBarFill" style="width:0%"></div></div>
+        <div>Качество: <span id="quality">—</span></div>
+          <div class="bar" aria-hidden="true"><div class="bar-fill quality" id="qualityBarFill" style="width:0%"></div></div>
+        <div>Режим: <span id="modeLabel">Стандарт</span></div>
+        <button id="restartBtn" class="btn">Перезапустить</button>
+        <a class="btn" href="index.html">Назад</a>
+      </div>
+    </div>
+    <p class="note">Это простая обучающая мини-игра — демонстрация контроля дуги.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">© 2025 Сварог</div>
+  </footer>
+
+  <script src="js/welding_game.js"></script>
+</body>
+</html>

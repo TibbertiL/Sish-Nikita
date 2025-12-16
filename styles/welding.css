@@ -1,0 +1,32 @@
+/* Simple styles for the welding mini-game */
+.game-wrap { display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; }
+canvas#weldCanvas { background: #f8f8f8; border: 1px solid #ddd; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.hud { display:flex; flex-direction:column; gap:8px; min-width:180px; }
+.hud .btn { display:inline-block; margin-top:8px; }
+.hint { color:#fff; margin-bottom:8px }
+.note { color:#777; font-size:0.9rem; margin-top:12px }
+
+/* Background for welding game page */
+body.welding-bg {
+	background-image: url('../images/electric_hive.svg');
+	background-size: cover;
+	background-position: center center;
+	background-attachment: fixed;
+	color: #eaf6fb;
+}
+
+.game-controls { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+.game-controls label { color: #dff7ff; }
+.game-controls select { padding:6px 8px; border-radius:4px; border:1px solid rgba(255,255,255,0.12); background: rgba(0,0,0,0.35); color: #fff; }
+.mode-hint { color:#cfeff6; font-size:0.9rem; margin-left:6px }
+
+/* slightly darken canvas area for contrast */
+canvas#weldCanvas { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); }
+
+/* Progress / quality bars */
+.bar { width:220px; height:12px; background:rgba(0,0,0,0.28); border-radius:8px; overflow:hidden; margin:6px 0; }
+.bar-fill { height:100%; background: linear-gradient(90deg,#ffb347,#ff7a18); width:0%; transition:width .18s linear; }
+.bar-fill.quality { background: linear-gradient(90deg,#6ee7b7,#2dd4bf); }
+
+.hud { display:flex; flex-direction:column; gap:8px; min-width:260px; }
+
